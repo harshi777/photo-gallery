@@ -1,0 +1,17 @@
+/* Import Tailwind's three layers:
+   - base: resets & default HTML element styles
+   - components: reusable component classes
+   - utilities: all the utility classes (flex, text-*, bg-*, etc.) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Set the default font to our custom body font from Google Fonts */
+body {
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* Smooth image loading — prevent layout shift while images load */
+img {
+  display: block;
+}
